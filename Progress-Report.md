@@ -8,7 +8,7 @@
 ***
 
 ## Table Of contents
-[1. Introduction of Project](.#1. Introduction of Project)      
+[1. Introduction of Project](.## 1. Introduction of Project)      
 2. Stakeholder  
 2.1 Salt Lake City Department of Public Utilities (SLCDPU)  
 2.2 Missions of Stakeholder  

@@ -8,7 +8,7 @@
 ***
 
 ## Table of contents
-* [Abstract](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Final-Report#Abstract) 
+* [Abstract](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Final-Report#abstract) 
 * [Introduction](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Final-Report#introduction)    
 * [Problem Description](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Final-Report#Problem-Description)    
 * [Background](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Final-Report#Background)    

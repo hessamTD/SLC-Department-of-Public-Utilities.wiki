@@ -7,7 +7,7 @@
 
 ***
 
-## Table Of contents
+## Table of contents
 * [Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
 * [Stakeholder](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#2-stakeholder)    
 * [Salt Lake City Department of Public Utilities (SLCDPU)](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#21-salt-lake-city-department-of-public-utilities-slcdpu)    

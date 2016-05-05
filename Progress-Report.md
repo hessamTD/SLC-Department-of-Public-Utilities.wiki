@@ -8,7 +8,7 @@
 ***
 
 ## Table Of contents
-[1. Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report/_edit#1-introduction-of-project)    
+[1. Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
 
 1. Introduction of Project      
 2. Stakeholder  

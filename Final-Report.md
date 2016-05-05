@@ -87,14 +87,14 @@ Current model uses rainfall-runoff and precipitation data are achieved based on 
 ![Schematic of future demand and water availability trend](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/Images/Schematic of future demand and water availability trend.png)    
 Fig. 3 Schematic of future demand and water availability trend.    
 
-There are two important changes that feasibly or already effecting future condition. Those two are climate change and population growth as already mentioned earlier. Fig. 3 illustrates potential impacts to water supply with shifting supply and demand caused by climate change. The solid blue and red lines represent the 30 year mean of Public Utilities’ water resources emanating from the four Wasatch streams, and total water demand, respectively. The dashed blue line shows the change in water supply from the Wasatch streams if temperatures increase 5° F, and the dashed red line is a hypothetical future demand scenario. Under current conditions, storage and groundwater are needed to make up the volume difference between late summer (~July–October) supply and demand (the solid lines). Under possible future conditions, additional storage and groundwater may be needed to make up for the larger late-summer volume difference between future supply and demand (the dashed lines). In this project, in order to simulate the climate change, future precipitation have been projected. This projected precipitation is achieved by http://gdo-dcp.ucllnl.org website. Detail process can be found [here]. Also the increase in demand is projected based on the population growth rate. Population growth rate for Salt Lake City, Midvale, and Murray is 1.5%, 7.01%, and 0.79% respectively.
+There are two important changes that feasibly or already effecting future condition. Those two are climate change and population growth as already mentioned earlier. Fig. 3 illustrates potential impacts to water supply with shifting supply and demand caused by climate change. The solid blue and red lines represent the 30 year mean of Public Utilities’ water resources emanating from the four Wasatch streams, and total water demand, respectively. The dashed blue line shows the change in water supply from the Wasatch streams if temperatures increase 5° F, and the dashed red line is a hypothetical future demand scenario. Under current conditions, storage and groundwater are needed to make up the volume difference between late summer (~July–October) supply and demand (the solid lines). Under possible future conditions, additional storage and groundwater may be needed to make up for the larger late-summer volume difference between future supply and demand (the dashed lines). In this project, in order to simulate the climate change, future precipitation have been projected. This projected precipitation is achieved by http://gdo-dcp.ucllnl.org website. Detail process can be found [here](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/WEAP-model/Projected%20Precipitation.docx). Also the increase in demand is projected based on the population growth rate. Population growth rate for Salt Lake City, Midvale, and Murray is 1.5%, 7.01%, and 0.79% respectively.
 
 ## Performance Metrics
 Performance metrics considered here is reliability. This will show how the system works for the decreased or increased water supply and population (or demand). Reliability analysis is done by WEAP model. WEAP model itself can calculate reliability following equation (1)    
 
-![Equation 1](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/Images/Schematic of future demand and water availability trend.png)    
+![Equation 1](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/Images/Equation 1.PNG)    
 
-Reliability in WEAP is the percent of the timesteps in which a (demand site’s demand/flow requirement’s demand/reservoir’s hydropower energy demand) was fully satisfied. For example, if a demand site has unmet demands in 6 months out of a 10-year scenario, the reliability would be (10*12-6)/(10*12)=95% [4]
+Reliability in WEAP is the percent of the timesteps in which a (demand site’s demand/flow requirement’s demand/reservoir’s hydropower energy demand) was fully satisfied. For example, if a demand site has unmet demands in 6 months out of a 10-year scenario, the reliability would be (10x12-6)/(10x12)=95% [4]
 
 
 ## List of Alternatives
@@ -129,23 +129,23 @@ New well installation is considered by using step function. Converting the unit 
 ![New well in WEAP](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/Images/New well in WEAP.png)    
 Fig. 5 New well in WEAP.    
 
-The values for the new wells in WEAP is automatically changed by scripting option. Values are entered in terms of step function. Examples of scripting is shown in Fig. 6, and the whole scripting can be found in [here].    
+The values for the new wells in WEAP is automatically changed by scripting option. Values are entered in terms of step function. Examples of scripting is shown in Fig. 6, and the whole scripting can be found in [here](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/WEAP-model/Scripting_3).    
 
 ![Scripting for new well installation](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/Images/Scripting for new well installation.png)    
 Fig. 6 Scripting for new well installation.     
 
-This scripting includes calculation of operation cost. Averaged cost for operation and maintenance is estimated to be $0.0000001 per cubic meter by [5]. There are two additional scripting code for projected precipitation creation ([Here]) and adaption to WEAP ([Here]). Each scripting can be found by link after each scripting. Demand projection owing to the population growth is considered as shown in Fig. 7.    
+This scripting includes calculation of operation cost. Averaged cost for operation and maintenance is estimated to be $0.0000001 per cubic meter by [5]. There are two additional scripting code for projected precipitation creation ([Here](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/WEAP-model/Scripting_1)) and adaption to WEAP ([Here](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/WEAP-model/Scripting_2)). Each scripting can be found by link after each scripting. Demand projection owing to the population growth is considered as shown in Fig. 7.    
 
 ![Population growth in WEAP](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/Images/Population growth in WEAP.png)    
 Fig. 7 Population growth in WEAP.    
 
-Finally, schematic of proposed WEAP model is shown in Fig 8.
+Finally, schematic of proposed WEAP model is shown in Fig 8, and model is available [here](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/WEAP-model/Salt%20Lake%20City_WRP.zip).
 
 ![Schematic of proposed WEAP model](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/Images/Schematic of proposed WEAP model.png)    
 Fig. 8 Schematic of proposed WEAP model. 
 
 ## Evaluate Alternatives 
-Evaluation of alternatives can be easily done by clicking Run Script button in scripting option. By running script, the csv format file will be automatically created to store all results. Name of result file will include initial running time so that to save multiple result without changing name of existing file. The model will run for 15 different installation time with four different scenario for each installation time. Summary of results are shown in Fig 9.    
+Evaluation of alternatives can be easily done by clicking Run Script button in scripting option. By running script, the csv format file will be automatically created to store all results. Name of result file will include initial running time so that to save multiple result without changing name of existing file. The model will run for 15 different installation time with four different scenario for each installation time. Summary of results are shown in Fig 9 and details can be found [here](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/tree/master/Results).    
 
 ![WEAP model results](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/blob/master/Images/WEAP model results.png)    
 Fig. 8 WEAP model results.  
@@ -155,14 +155,16 @@ As shown in Fig. 9, the reliability will decrease as installation time put offs.
 
 ## Conclusion
 In this project, we developed the new WEAP model for SLCDPU. New WEAP model enables to simulate the future water resource management including groundwater source. Furthermore, the model can be used as tool for determining installation time of new well. Even though the model includes numbers of assumption, this model is meaningful for following reasons:    
+
 1) New model can consider most of water sources used for SLCDPU    
 2) Scripting model enables automatic multi-period scenario simulation.    
 3) Adaptability of model is high enough to replace with more accurate data if it can be achieved later.    
+
 The best alternative with proposed model seems to be new well installation in 2025. This may vary based on the stakeholder’s preference, but the sets of results are expected to give an idea of when to install new well. 
 
 ## References
-[1] Utah Foundation, “A Snapshot of 2050: An analysis of Projected Population Change in Utah”, Report Number 720, April 2014
-[2] Salt Lake City Department of Public Utilities, “2009 Water Conservation Master Plan”, 2009, PDF
-[3] Salt Lake City Department of Public Utilities, “2014 Salt Lake City Water Conservation Master Plan”, 2014, http://www.slcdocs.com/utilities/PDF%20Files/2014%20SLC%20Water%20Conservation%20Master%20Plan.pdf
-[4] Stockholm Environment Institute, “WEAP User Guide”
+[1] Utah Foundation, “A Snapshot of 2050: An analysis of Projected Population Change in Utah”, Report Number 720, April 2014    
+[2] Salt Lake City Department of Public Utilities, “2009 Water Conservation Master Plan”, 2009, PDF    
+[3] Salt Lake City Department of Public Utilities, “2014 Salt Lake City Water Conservation Master Plan”, 2014, http://www.slcdocs.com/utilities/PDF%20Files/2014%20SLC%20Water%20Conservation%20Master%20Plan.pdf    
+[4] Stockholm Environment Institute, “WEAP User Guide”    
 [5] Rizzo, D. M., & Dougherty, D. E. (1996). Design optimization for multiple management period groundwater remediation. Water Resources Research, 32(8), 2549-2561.

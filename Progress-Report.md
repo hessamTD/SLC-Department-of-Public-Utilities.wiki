@@ -8,34 +8,29 @@
 ***
 
 ## Table Of contents
-[Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
-[Stakeholder](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#2-Stakeholder)    
-[Salt Lake City Department of Public Utilities (SLCDPU)](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
-[Missions of Stakeholder](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
-[1. Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
-[1. Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
-[1. Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
-[1. Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
-[1. Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
-[1. Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+* [Introduction of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+* [Stakeholder](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#2-stakeholder)    
+* [Salt Lake City Department of Public Utilities (SLCDPU)](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+    * [Missions of Stakeholder](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+    * [Service Area](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+    * [Water Sources](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+    * [Current Problem](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+    * [Object of stakeholder](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+* [Description of Project](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+    * [Quantitative Metric(s)](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+    * [The proposed management alternative](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+        * [Supply side](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+        * [Demand Side](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+    * [WEAP ("Water Evaluation And Planning" system)](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/wiki/Progress-Report#1-introduction-of-project)    
+* [Major findings to date and future steps](https://github.com/hessamTD/SLC-Department-of-Public-Utilities/
 
-
-
-1. Introduction of Project      
-2. Stakeholder  
-2.1 Salt Lake City Department of Public Utilities (SLCDPU)  
-2.2 Missions of Stakeholder  
-2.3 Service Area  
-2.4 Water Sources   
-2.5 Current Problem  
-2.6 Object of stakeholder  
-3. Description of Project  
 3.1 Quantitative Metric(s)  
 3.2 The proposed management alternative    
 3.2.2 Supply side     
 3.2.1 Demand Side   
 3.3 WEAP ("Water Evaluation And Planning" system)  
-4. Major findings to date and future steps
+4. Major findings to date and future stepswiki/Progress-Report#1-introduction-of-project)    
+
 
 ***
 ## 1. Introduction of Project
